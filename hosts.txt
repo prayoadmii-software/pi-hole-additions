@@ -1,7 +1,7 @@
 # =========================================================================
 # Repository: https://github.com/prayoadmii-software/pi-hole-additions
 #
-# To Add To Your PI Hole Open Your Admin Page
+# To Add This List To Your PI-Hole Open Your PI-Hole Admin Page
 # And Go To Lists Then At Add A New Subscribed List Put
 #
 # https://raw.githubusercontent.com/prayoadmii-software/pi-hole-additions/main/hosts.txt
@@ -9,10 +9,11 @@
 # As A Address And Add As A Blocklist (Red Button)
 # 
 # If You Want Cartgoary By Category List See README.md In category Folder
-# Adding This List To PI Hole Block Every Address We Can Think Of
+# Adding this list to PI-Hole Blocks Domains Included In This Repository
 # =========================================================================
 
 # This Part Are Copied From https://github.com/StevenBlack/hosts
+# Some Entry May Removed And Not Look Like Upstream Repository
 # ==================================================================
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
