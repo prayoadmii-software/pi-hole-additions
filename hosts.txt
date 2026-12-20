@@ -4,7 +4,7 @@
 # To Add To Your PI Hole Open Your Admin Page
 # And Go To Lists Then At Add A New Subscribed List Put
 #
-# 
+# https://raw.githubusercontent.com/prayoadmii-software/pi-hole-additions/main/hosts.txt
 #
 # As A Address And Add As A Blocklist (Red Button)
 # 
@@ -84,3 +84,10 @@ ff02::3 ip6-allhosts
 0.0.0.0 advertise.praysys.qzz.io
 # ===================================
 # End Of Our Own Service (Still Huh)
+
+# Start Of Rick Roll (Yea You Don't Want Him)
+# ============================================
+# Reason: Have Rick Roll Prank At The End
+0.0.0.0 grandtheftgta.com
+# ============================================
+# End Of Rick Roll
